@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+env/
+ENV/
+*.pkl
+*.h5
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Large files and datasets
+*.zip
+*.tar.gz
+*.rar
+ShoesDataset/
+archive*.zip
+ShoeClassifier-*/
+
+# Model files (optional - keep only the final model)
+# Comment out the line below if you want to include the model
+# SoleNet/model/*.keras
+# SoleNet/model/*.tflite
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+ShoesDataset

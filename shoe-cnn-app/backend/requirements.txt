@@ -1,0 +1,8 @@
+flask
+flask-cors
+numpy
+Pillow
+
+# TensorFlow requires Windows Long Path support
+# See INSTALLATION.md for instructions
+tensorflow
